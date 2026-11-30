@@ -2,7 +2,7 @@
 #include <string>
 
 int main() {
-    // Declare a variable for the user name
+    // Define a variable for storing the name
     std::string name;
 
     // Read the user name
